@@ -441,24 +441,3 @@ The techniques developed in this project have applications in:
 - IoT and edge computing platforms
 
 For a comprehensive overview of the project's background, motivation, technical innovations, and research contributions, see **[PROJECT_OVERVIEW.md](PROJECT_OVERVIEW.md)**.
-
-## License and Citation
-
-This project is released under the MIT License for academic and research use. If you use this work in your research, please cite:
-
-```
-Deadlock Vaccination Simulator: A Proactive Approach to Deadlock Prevention
-[Your Institution/Research Group]
-[Year]
-```
-
-## Contributing
-
-Contributions are welcome! This project serves as a research platform and educational tool. Areas for contribution include:
-- New vaccination strategies and prevention algorithms
-- Performance optimizations and scalability improvements
-- Additional visualization and animation features
-- Integration with real operating systems or database systems
-- Educational materials and curriculum development
-
-Please see the project specifications in `.kiro/specs/` for detailed requirements and design documentation.
